@@ -1,0 +1,62 @@
+Frequently Asked Questions
+
+Q: How do I reset my password?
+A: You can reset your password by clicking the "Forgot Password" link on the login page. Enter your email address and we'll send you a reset link within 5 minutes. If you don't receive it, check your spam folder or contact support at support@company.com.
+
+Q: How do I contact support?
+A: You can reach our support team in several ways:
+- Email: support@company.com (24/7 response)
+- Live chat: Available on our website during business hours
+- Phone: 1-800-SUPPORT (Mon-Fri 9 AM - 6 PM EST)
+- Help center: Visit help.company.com for self-service options
+
+Q: What are your business hours?
+A: Our customer support is available 24/7 via email. Live chat and phone support are available Monday-Friday 9 AM to 6 PM EST. Our office hours are Monday-Friday 9 AM to 6 PM EST.
+
+Q: How do I update my account information?
+A: Log into your account and navigate to:
+- Settings > Profile to update personal information
+- Settings > Billing to update payment methods
+- Settings > Preferences to update notification settings
+
+Q: Is my data secure?
+A: Yes, we take data security very seriously. We use:
+- Industry-standard encryption (AES-256)
+- SOC2 Type II compliance
+- GDPR compliance for EU customers
+- Regular security audits and penetration testing
+- Two-factor authentication available
+
+Q: How do I cancel my subscription?
+A: You can cancel your subscription at any time by:
+1. Logging into your account
+2. Go to Settings > Billing
+3. Click "Cancel Subscription"
+4. Follow the confirmation steps
+Your service will continue until the end of your current billing period.
+
+Q: Do you offer refunds?
+A: Yes, we offer a 30-day money-back guarantee for new customers. For refund requests, please contact our billing team at billing@company.com with your account details.
+
+Q: How do I upgrade or downgrade my plan?
+A: You can change your plan at any time:
+1. Go to Settings > Billing
+2. Click "Change Plan"
+3. Select your new plan
+4. Confirm the changes
+Changes take effect immediately, with prorated billing adjustments.
+
+Q: Can I get training on how to use your product?
+A: Yes, we offer several training options:
+- Free onboarding session for new customers
+- Comprehensive documentation at help.company.com
+- Video tutorials on our YouTube channel
+- Paid training sessions for teams (contact sales@company.com)
+
+Q: What integrations do you support?
+A: We support over 50+ integrations including:
+- Popular CRM systems (Salesforce, HubSpot, Pipedrive)
+- Communication tools (Slack, Microsoft Teams, Discord)
+- Productivity apps (Google Workspace, Microsoft 365)
+- Payment processors (Stripe, PayPal, Square)
+Visit our integrations page for the full list.
